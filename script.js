@@ -5,6 +5,7 @@
    Give a post a url to link out instead of opening inline. */
 var SITE = {
 	name: 'Japhet Daisi',
+	title: 'japhy',
 	role: 'Founder of Verza. Software engineer.',
 	about: [
 		'Hey, I’m Japhet, but most people call me Japhy.',
